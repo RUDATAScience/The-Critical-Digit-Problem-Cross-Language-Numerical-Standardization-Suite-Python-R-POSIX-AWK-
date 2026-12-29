@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+\centering
+\caption{Provenance, disjoint split-half partitioning ($\mathcal{I}_{\mathrm{anchor}} \cap \mathcal{I}_{\mathrm{eval}} = \emptyset$), and role classification for the empirical US Census validation dataset (Listing S5).}
+\label{tab:supp_s6a}
+\scriptsize
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lllrp{5.8cm}}
+\toprule
+\textbf{Group} & \textbf{Provenance} & \textbf{Source} & \textbf{Sample\_Size} & \textbf{Role} \\
+\midrule
+Anchor Calibration Pool (I\_anchor) & Observed (raw) & US Census California Housing (sklearn observed MedInc, N\_raw=20,640) & 10000 & Estimates held-out reference (mu, sigma); never enters evaluation tests \\
+Protocol A Eval Strata (X\_obs, Y\_obs) & Observed (transformed) & US Census California Housing (sklearn observed MedInc, N\_raw=20,640) & 10000 & Purely observed cross-language I/O audit (AWK \%.6g, R cat 7d, Gold \%.17g) \\
+Protocol B Semi-Synthetic Control & Observed + Controlled Shift & US Census California Housing (sklearn observed MedInc, N\_raw=20,640) + delta\_N & 10000 & Tests Pre-I/O vs. Post-I/O micro-effect recovery on identical real observations \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
