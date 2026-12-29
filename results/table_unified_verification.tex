@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering
+\caption{Unified Gold format verification across Exp-I--Exp-IV ($N=10^5$, $\mu_0=10^7$, vs.\ 50-digit dataset Oracle).}
+\label{tab:unified_final_verification}\label{tab:unified_final_verification_ja}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrlrrrr}
+\toprule
+Pipeline / Format & Ties & $0/1$ Crash & Empirical $Z$ Reach & 1st-Half Rank Bias & $\mathrm{LRE}(D_N)$ & $\mathrm{LRE}(E_{\max})$ & $\mathrm{LRE}(\mathrm{SD}_{\mu_0=10^7})$ \\
+\midrule
+Py-Default (res53 + 1-pass SD) & 0 & 0 & $[-4.86\sigma, +4.59\sigma]$ & -30.3334 & 6.97 & 3.66 & 0.86 \\
+R-Default (32b-1w + Welford) & 2 & 0 & $[-4.63\sigma, +4.59\sigma]$ & +16.9735 & 0.44 & 3.38 & 2.83 \\
+R-Pipe cat() (7-digit) & 438 & 0 & $[-4.63\sigma, +4.59\sigma]$ & +16.9714 & 0.44 & 3.38 & 2.83 \\
+mawk-Default (\%.6g + 1-pass SD) & 4,323 & 0 & $[-4.86\sigma, +4.61\sigma]$ & -30.3552 & 4.48 & 2.16 & 0.00 \\
+\midrule
+Python [Gold Unified S1-S4] & 0 & 0 & $[-4.86\sigma, +4.59\sigma]$ & -30.3334 & 14.53 & 16.00 & 9.78 \\
+R [Gold Unified S1-S4] & 0 & 0 & $[-4.86\sigma, +4.59\sigma]$ & -30.3334 & 14.53 & 16.00 & 9.78 \\
+mawk [Gold Unified S1-S4] & 0 & 0 & $[-4.86\sigma, +4.59\sigma]$ & -30.3334 & 14.53 & 16.00 & 9.78 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

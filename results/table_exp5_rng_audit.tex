@@ -1,0 +1,40 @@
+\begin{table}[htbp]
+\centering
+\caption{Supplementary Exp-V: Effective bit depth and 2D lag/mantissa collision audit across NumPy, R \texttt{RNGkind()}, and \texttt{mawk}/\texttt{gawk} before and after Unified S2--S3 ($N=1,000,000$, $4096^2$ grid).}
+\label{tab:exp5_rng_audit}\label{tab:exp5_rng_audit_ja}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lllrrcrrr}
+\toprule
+Family & Generator / Configuration & Dyadic Bits & $\hat{v}_{\mathrm{gap},[0.5,1)}$ & $\hat{H}_2$ (Coll.\ Bits) & 1D Tie Pairs & $Z_{\mathrm{2D}}(\tau=1)$ & $Z_{\mathrm{2D}}(\tau=100)$ & $Z_{\mathrm{mant}}$ (Bits 1--12 vs 27--38) \\
+\midrule
+NumPy & PCG64 (default) & 53 & 40.78 & ${>}38.9$ & 0 & -0.84 & -0.54 & -0.46 \\
+NumPy & PCG64DXSM & 53 & 37.66 & ${>}38.9$ & 0 & -0.45 & +0.62 & -0.92 \\
+NumPy & SFC64 & 53 & 39.09 & ${>}38.9$ & 0 & -0.35 & -1.51 & +0.32 \\
+NumPy & Philox & 53 & 39.61 & ${>}38.9$ & 0 & +0.24 & -0.93 & +0.24 \\
+NumPy & MT19937 (NumPy) & 53 & 41.47 & ${>}38.9$ & 0 & -1.07 & -0.89 & +0.05 \\
+\midrule
+R RNGkind & Mersenne-Twister & 32 & 32.00 & $31.99$ & 117 & -0.75 & +0.38 & +3200.13 \\
+R RNGkind & L'Ecuyer-CMRG & 53* (non-2\^{}k) & 32.00 & $32.08$ & 110 & +2.41 & -0.17 & +1237.67 \\
+R RNGkind & Super-Duper & 53* (non-2\^{}k) & 32.00 & $31.99$ & 117 & +0.83 & -0.57 & +3199.92 \\
+R RNGkind & Marsaglia-Multicarry & 53* (non-2\^{}k) & 32.00 & $31.91$ & 124 & -1.64 & -2.90 & +3199.10 \\
+R RNGkind & Wichmann-Hill & 53 & 39.30 & ${>}38.9$ & 0 & +0.70 & -0.79 & +0.24 \\
+R RNGkind & Knuth-TAOCP-2002 & 53* (non-2\^{}k) & 30.00 & $30.09$ & 438 & +0.19 & -1.31 & +5072.69 \\
+R RNGkind & Knuth-TAOCP & 53* (non-2\^{}k) & 30.00 & $30.11$ & 432 & +0.82 & -1.40 & +5072.61 \\
+\midrule
+AWK rand() & mawk default (\%.6g) & 53* (non-2\^{}k) & 19.93 & $20.07$ & 455,637 & -0.79 & +0.22 & +1070.78 \\
+AWK rand() & mawk raw (\%.17g) & 53* (non-2\^{}k) & 32.00 & $32.15$ & 105 & -0.86 & -0.49 & +3198.72 \\
+AWK rand() & gawk default (\%.6g) & 53* (non-2\^{}k) & 19.93 & $20.07$ & 455,628 & -0.35 & +1.64 & +1073.45 \\
+AWK rand() & gawk raw (\%.17g) & 52 & 38.23 & ${>}38.9$ & 0 & -0.42 & +1.55 & +1.44 \\
+AWK rand() & gawk -M MPFR (PREC=113 -> f64) & 53 & 40.27 & ${>}38.9$ & 0 & -1.19 & +1.17 & +0.45 \\
+\midrule
+Reference & Legacy 15-bit ANSI LCG & 15 & 15.00 & $15.00$ & 15,251,355 & -1.44 & -0.43 & +5801.95 \\
+\midrule
+Unified S2+S3 & NumPy PCG64 + S2/S3 & 52 & 43.89 & ${>}38.9$ & 0 & -0.68 & -1.07 & -0.84 \\
+Unified S2+S3 & R L'Ecuyer-CMRG + S2/S3 & 52 & 37.04 & ${>}38.9$ & 0 & -0.95 & +0.21 & +2.41 \\
+Unified S2+S3 & R Knuth-TAOCP-2002 + S2/S3 & 52 & 39.51 & ${>}38.9$ & 0 & +0.53 & -0.37 & +0.19 \\
+Unified S2+S3 & mawk rand() + S2/S3 & 52 & 36.97 & ${>}38.9$ & 0 & +1.28 & +1.02 & +0.58 \\
+Unified S2+S3 & gawk rand() + S2/S3 & 52 & 39.24 & ${>}38.9$ & 0 & -1.60 & +0.06 & -0.42 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

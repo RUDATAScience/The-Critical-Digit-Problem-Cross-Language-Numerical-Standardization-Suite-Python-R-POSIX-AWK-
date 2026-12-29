@@ -1,0 +1,122 @@
+{
+  "timestamp_utc": "2026-12-29T09:32:58Z",
+  "run_profile": "standard",
+  "master_seed": 20261229,
+  "total_elapsed_sec": 749.17,
+  "stage_timings_sec": {
+    "stage1_track_a_sec": 651.68,
+    "stage2_track_b_sec": 56.14,
+    "stage3_exp2_to_4_sec": 5.52,
+    "stage4_exp5_sec": 35.56
+  },
+  "twin_oracle_ks_diff_decimal50_vs_gawk165": 9.37042236328125e-39,
+  "versions": {
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "scipy": "1.16.3",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.0",
+    "r": "R version 4.6.2 (2026-10-29)",
+    "posix_awk_alias": "mawk",
+    "gawk": "GNU Awk 5.2.1, API 3.2, PMA Avon 8-g1, (GNU MPFR 4.2.1, GNU MP 6.3.0)",
+    "gawk_mpfr_enabled": true
+  },
+  "files": {
+    "canonical_5point_vectors.csv": {
+      "size_bytes": 541,
+      "sha256": "9079f971422cce34393744ea8f1cab72bbf99f5bfe1058fd7a72e4a98e39d5b2"
+    },
+    "exp3_common_lattice_sweep.csv": {
+      "size_bytes": 494,
+      "sha256": "959f2a4be9cfb5ffa2e412c447b8c01bdf10f50c64d86b2ae7765f9ed5e342ab"
+    },
+    "exp5_pcg64_4runtime_consensus.csv": {
+      "size_bytes": 319,
+      "sha256": "c7bec021ef8e271b8e9917a8cb11ba9da74f9528e4919c032db737cc2eb40a60"
+    },
+    "fig1_phase_diagram.pdf": {
+      "size_bytes": 30089,
+      "sha256": "f0ddf158549f8ce5fa82d40e2ab443ed5e50bae577b70285f2fd8e9a2285bc32"
+    },
+    "fig1_phase_diagram.png": {
+      "size_bytes": 209292,
+      "sha256": "1255bce056b838a109bc6dd5372fb089f9f6d70e08efa4a494fc1cfabcc409d5"
+    },
+    "fig2_deadband_power.pdf": {
+      "size_bytes": 24426,
+      "sha256": "6c5d955fbb04eba15a98a0cb277d0dd6e222a0ba6bde59cbffaa129742b5dc40"
+    },
+    "fig2_deadband_power.png": {
+      "size_bytes": 191964,
+      "sha256": "5b36d6182dffd90da83834eb0d7fe92ad63efc47a379795f1770f8aec510ab58"
+    },
+    "fig_exp2_to_4_mechanisms.pdf": {
+      "size_bytes": 46019,
+      "sha256": "2a40b3b740856df9c46376f3e1fd33488bd8029ab9336bf452d086e54956685d"
+    },
+    "fig_exp2_to_4_mechanisms.png": {
+      "size_bytes": 426530,
+      "sha256": "37b58fdb64bac9676b5c2f5e5361ca898212c2c6b9b4abde9d3f0d08f757ea57"
+    },
+    "fig_exp5_rng_generality.pdf": {
+      "size_bytes": 30799,
+      "sha256": "0f1a58a7979a34ee5ceac186d4913fe3beeab756f3f078bf167ef53f3234a483"
+    },
+    "fig_exp5_rng_generality.png": {
+      "size_bytes": 369930,
+      "sha256": "c21d3ae1bf3918c5820848b42be45e87daf3ebd05b5f83660d81eb609a335853"
+    },
+    "fig_unified_standard_proof.pdf": {
+      "size_bytes": 31205,
+      "sha256": "b16c642e18ab5b378affef3f7275155f85e734d8a17170237bbb631a4788d1fe"
+    },
+    "fig_unified_standard_proof.png": {
+      "size_bytes": 367704,
+      "sha256": "1b1cf6cd05be45a48f2b673e05cbabbdd624eb12ec26d4c97f9b9847bf0b7233"
+    },
+    "table1_boilerplate_pre_io.csv": {
+      "size_bytes": 8713,
+      "sha256": "b006d5b35770705f490d114804cc54c2aa3e4faf858024124b8a8764ea24734e"
+    },
+    "table1_boilerplate_pre_io.tex": {
+      "size_bytes": 5375,
+      "sha256": "e22632c0226889cbec1ad2d4938b5d878d641213ffa99addaedda552a900abe1"
+    },
+    "table2_deadband_post_io.csv": {
+      "size_bytes": 9173,
+      "sha256": "9e90aad9743a18e43cd91d27cea5fa481028d79d6eba434f8ef874729b0636ac"
+    },
+    "table2_deadband_post_io.tex": {
+      "size_bytes": 4757,
+      "sha256": "96a5c3c62f3f7f56dd9b13dd5e6994b4bc8aa920a09172bfb09f8e8612006f03"
+    },
+    "table3_gold_lre.csv": {
+      "size_bytes": 541,
+      "sha256": "143484220b71c96f82ababf6ab03dd19f6c26d273e585dc5fea9b6f01e49d145"
+    },
+    "table3_gold_lre.tex": {
+      "size_bytes": 1484,
+      "sha256": "10dcc4d80e2445c7251fc7fd99f3c08d9a2ff75abe95cfdd613addcb60cbb319"
+    },
+    "table_exp5_rng_audit.csv": {
+      "size_bytes": 1623,
+      "sha256": "b5fc79b08eabb402b308b7673725252d233ec6034944fb0a07d3b8f29d3234e0"
+    },
+    "table_exp5_rng_audit.tex": {
+      "size_bytes": 2819,
+      "sha256": "28b4aa356252930f210291c936e8cb80c5c8a5072699a44806c5a286deff4a9f"
+    },
+    "table_unified_verification.csv": {
+      "size_bytes": 668,
+      "sha256": "c7b1e862992ed802a4d8de4bbce2e775af39884b4244b077180ac246f126d9e3"
+    },
+    "table_unified_verification.tex": {
+      "size_bytes": 1252,
+      "sha256": "a584dbf6018960ebfbd3857aaf7d05525a704d5668005a36e64f7124174c2a92"
+    },
+    "trackB1_mt624_state_sync.csv": {
+      "size_bytes": 357,
+      "sha256": "688355e2b6a74b1d9ddb6f80868b50529d39fb2334ded408100840781a6a6ff3"
+    }
+  }
+}

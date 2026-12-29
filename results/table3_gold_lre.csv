@@ -1,0 +1,7 @@
+Regime,Pipeline,Ties_X,LRE_Mean,LRE_SD,LRE_KS_DN,LRE_Wilcox_ZW,LRE_Tail_Emax
+Unstandardized,"Python Default (res53, 2-word)",0,10.35,11.07,6.97,7.13,3.66
+Unstandardized,"R Default (32-bit fixup, 1-word)",2,2.7,2.83,0.44,0.31,3.38
+Unstandardized,"mawk Default (%.6g, 1-pass)",4323,9.19,8.46,4.48,4.2,2.16
+Gold Unified,Python Gold (52-bit Midpoint + Welford),0,14.43,14.7,14.53,16.0,16.0
+Gold Unified,R Gold (52-bit Midpoint + Welford),0,14.43,14.7,14.53,16.0,16.0
+Gold Unified,mawk Gold (52-bit Midpoint + %.17g),0,14.43,14.7,14.53,16.0,16.0

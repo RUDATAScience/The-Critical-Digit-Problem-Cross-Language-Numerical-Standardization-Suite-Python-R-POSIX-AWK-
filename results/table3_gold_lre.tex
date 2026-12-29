@@ -1,0 +1,22 @@
+\begin{table}[htbp]
+\centering
+\caption{Track B2 cross-language consensus ($\mathrm{LRE}_{\mathrm{CrossLang}}$, max 17.0) and accuracy against twin multi-precision oracles ($\mathrm{LRE}_{\mathrm{Oracle}}$, max 16.0) at $N = 100,000$.}
+\label{tab:gold_lre}\label{tab:gold_lre_ja}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llrrrrrr}
+\toprule
+Regime & Pipeline / Consensus Metric & Ties ($X$) & $\mathrm{LRE}$(Mean) & $\mathrm{LRE}$(SD) & $\mathrm{LRE}$($D_N$) & $\mathrm{LRE}$($Z_W$) & $\mathrm{LRE}$($E_{\max}$) \\
+\midrule
+Unstandardized & Python Default (res53, 2-word) & 0 & 10.35 & 11.07 & 6.97 & 7.13 & 3.66 \\
+Unstandardized & R Default (32-bit fixup, 1-word) & 2 & 2.70 & 2.83 & 0.44 & 0.31 & 3.38 \\
+Unstandardized & mawk Default (\%.6g, 1-pass) & 4,323 & 9.19 & 8.46 & 4.48 & 4.20 & 2.16 \\
+Unstandardized & \textbf{Cross-Language $\mathrm{LRE}_{\mathrm{CrossLang}}$} & --- & \textbf{2.70} & \textbf{2.83} & \textbf{0.44} & \textbf{0.31} & \textbf{2.18} \\
+\midrule
+Gold Unified & Python Gold (52-bit Midpoint + Welford) & 0 & 14.43 & 14.70 & 14.53 & 16.00 & 16.00 \\
+Gold Unified & R Gold (52-bit Midpoint + Welford) & 0 & 14.43 & 14.70 & 14.53 & 16.00 & 16.00 \\
+Gold Unified & mawk Gold (52-bit Midpoint + \%.17g) & 0 & 14.43 & 14.70 & 14.53 & 16.00 & 16.00 \\
+Gold Unified & \textbf{Cross-Language $\mathrm{LRE}_{\mathrm{CrossLang}}$} & --- & \textbf{17.00} & \textbf{17.00} & \textbf{17.00} & \textbf{17.00} & \textbf{17.00} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
