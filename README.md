@@ -54,7 +54,7 @@ This package empirically audits how these architectural asymmetries distort Kolm
 
 ---
 
-### 3. Summary of the Five-Stage Experiment Suite (Exp-I to Exp-V)
+### 3. Summary of the Five-Stage Experiment Suite (in all _audit.ipynb / Exp-I to Exp-V)
 Observed duplicate counts and Monte Carlo rejection rates vary moderately across seeds, operating systems, and runtime versions; structural phase-transition boundaries follow the closed-form scaling laws derived in Sections 2–3 and Appendix A of the manuscript.
 
 | Exp. ID | Notebook | Audited Phenomenon & Theoretical Boundary | Generated Overleaf Assets |
