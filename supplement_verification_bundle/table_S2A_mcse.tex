@@ -1,0 +1,20 @@
+\begin{table}[htbp]
+\centering
+\caption{MCSE-controlled audit with 95\% Wilson CIs ($N=10^4, T=300$; Listing S1).}
+\label{tab:supp_s2a}
+\scriptsize
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrrrrrr}
+\toprule
+\textbf{Configuration} & \textbf{Trials\_T} & \textbf{Mean\_PoolTie} & \textbf{TypeI\_005} & \textbf{TypeI\_MCSE} & \textbf{TypeI\_95CI} & \textbf{Power\_H1} & \textbf{Power\_MCSE} & \textbf{Power\_95CI} & \textbf{Silent\_Viol\_Rate} & \textbf{SVR\_MCSE} \\
+\midrule
+Gold-52b (S1-S4) & 300 & 0.0 & 0.05 & 0.0126 & [0.0305, 0.0808] & 0.8433 & 0.021 & [0.7979, 0.8801] & 0.0 & 0.0 \\
+R-32b Equivalent & 300 & 0.0 & 0.0433 & 0.0118 & [0.0255, 0.0727] & 0.8 & 0.0231 & [0.7511, 0.8413] & 0.0333 & 0.0104 \\
+R-Pipe 7-SigFig & 300 & 0.00091 & 0.0433 & 0.0118 & [0.0255, 0.0727] & 0.79 & 0.0235 & [0.7404, 0.8323] & 1.0 & 0.0 \\
+POSIX-AWK 6-SigFig & 300 & 0.00902 & 0.0533 & 0.013 & [0.0331, 0.0849] & 0.82 & 0.0222 & [0.7726, 0.8593] & 1.0 & 0.0 \\
+Post-IO Fixed d=2 & 300 & 0.99495 & 0.0433 & 0.0118 & [0.0255, 0.0727] & 0.6567 & 0.0274 & [0.6013, 0.7081] & 1.0 & 0.0 \\
+Post-IO Fixed d=1 (Deadband) & 300 & 0.99945 & 0.04 & 0.0113 & [0.0230, 0.0686] & 0.04 & 0.0113 & [0.0230, 0.0686] & 1.0 & 0.0 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

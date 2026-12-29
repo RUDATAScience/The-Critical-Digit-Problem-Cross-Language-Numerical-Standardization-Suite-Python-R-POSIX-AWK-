@@ -1,0 +1,7 @@
+Supp_Section,Listing,Target_Verification,Replications,Seed_Rule
+Sec. S1 (Table S1),Listing S0,Algebraic series & StRD 10^7 variance,"Deterministic + N=3,000",Exact / Algebraic
+Sec. S2 (Tables S2A-B),Listing S1,MCSE<=0.01 audit & N<=10^7 stopping,T=300; sequential t,20261229 + 1e6 + g*1e4 + t
+Sec. S3 (Table S3),Listing S2,5-procedure KS/WMW/Permutation split,"T=200, B_perm=99",20261229 + 2e6 + g*1e4 + t
+Sec. S4 (Tables S4A-B),Listing S3,25-fold eta & 6-DGP context shifts,"T=200 per (DGP, d)",20261229 + 3e6 + g*1e4 + t
+Sec. S5 (Tables S5A-B),Listing S4,Sawtooth resonance & sigmoid kappa,T=100 per fine step,20261229 + 4e6 + g*1e4 + t
+Sec. S6 (Tables S6A-B),Listing S5,Disjoint real-data Protocols A & B,B=50 paired bootstraps,20261229 + 5e6 (split) / 5e7

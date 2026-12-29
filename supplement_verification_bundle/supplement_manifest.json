@@ -1,0 +1,28 @@
+{
+  "mode": "quick_verify",
+  "master_seed": 20261229,
+  "elapsed_sec": 128.19,
+  "files": {
+    "fig_supp_peer_review_defense.pdf": "b6ed5899edb0682f2c7924dde9c0e9134720a7f0148489583dd844d7ec2a7f95",
+    "fig_supp_peer_review_defense.png": "2ce220a942797cc43429fed01ab57aa24e9dfcc13c0685bde3acf9cebfb9eacb",
+    "table_C1_reproducibility_map.tex": "32eff9b4315fbf64d8d66c7f568946a117b1e25d4fbe9ef8fd88a0e8547e0a79",
+    "table_C1_reproducibility_mapping.csv": "b3ad87b9187af247e49111e39315ad45a13bf369d5e06b96aa48a7f7253e65e0",
+    "table_S1_algebraic.tex": "8269e0de668bab05715a0d8d09d99a05349ef60497230fc4c84ab98a0a01b341",
+    "table_S1_algebraic_identities.csv": "f2da7be8357facddbf7b6e168127f0f84970f4464c0d1094bf799a2bb548cfba",
+    "table_S2A_mcse.tex": "5ae10297456cf7c4cf499fa0f0b634f517b9b3ac2f6fa3d452f1999fb31e812a",
+    "table_S2A_mcse_controlled_audit.csv": "5fe605f007b3478b8b66fd64a2480328b0e079abf37dd058ec091c372ece973b",
+    "table_S2B_macro.tex": "589c6d13f8ae42ead7677fd1eb167b326f4a6adc8d4c5f5290abc9b38632b7ef",
+    "table_S2B_macroscopic_stopping.csv": "11db27f4ff51d53f64c065cbd3734707994e144761dd54452097a55b428c702e",
+    "table_S3_five_procedures_disentangled.csv": "1b031ee82e7d68f5458d9ce513cc97330b884e789d1051fe3aa9a464d2a63f09",
+    "table_S3_five_procs.tex": "10ab5e9e18243a7c1c93928ff135e74faaed20a28e21c67fc7df5179c6b4a37a",
+    "table_S4A_25fold_threshold_sensitivity.csv": "83b97a0054d83708c26c4129f7e7d291084bc0e88ffd6d496943edd019748dae",
+    "table_S4B_six_dgp_context_shifts.csv": "4fe041cd0599235fae82b2700ebf81cd0412913118fe72af5412b336a035d25e",
+    "table_S4B_six_dgps.tex": "733f886397f5e567352ffc296672ac9c516b04d75b97d9dba06b27f14edcbd5f",
+    "table_S5A_sawtooth_resonance_scan.csv": "95537fdbee3f2da42bcfd3403b3512b970bc73bbe0723903067722f109e086e6",
+    "table_S5B_sigmoid.tex": "ed65ee463e13181822270ba7d1a205e88d872f2637a360569ee9cdd050a3e8b8",
+    "table_S5B_sigmoid_ks_transition.csv": "81c73e1ec32f694ef1ea136ae785671f1e765b52b6efc60e3a99906875b2804c",
+    "table_S6A_empirical_provenance.csv": "980d7dd8e0a42718ba1de75c4d4a1367293e1ad5e489cec96cc0741aa879926c",
+    "table_S6B_realworld.tex": "eb5804eb21753a417388406bee349b53574927a65050bcb350407c7d1a9dc790",
+    "table_S6B_realworld_protocolAB_validation.csv": "dafd4332422b5af82d505d7d9c1ab520b70e7c3f52ea46599e3a113f1a6526e8"
+  }
+}

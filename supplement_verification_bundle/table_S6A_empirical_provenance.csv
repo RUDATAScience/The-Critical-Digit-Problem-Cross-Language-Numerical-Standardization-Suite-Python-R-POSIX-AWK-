@@ -1,0 +1,4 @@
+Group,Provenance,Source,Sample_Size,Role
+Anchor Calibration Pool (I_anchor),Observed (raw),"US Census California Housing (sklearn observed MedInc, N_raw=20,640)",10000,"Estimates held-out reference (mu, sigma); never enters evaluation tests"
+"Protocol A Eval Strata (X_obs, Y_obs)",Observed (transformed),"US Census California Housing (sklearn observed MedInc, N_raw=20,640)",10000,"Purely observed cross-language I/O audit (AWK %.6g, R cat 7d, Gold %.17g)"
+Protocol B Semi-Synthetic Control,Observed + Controlled Shift,"US Census California Housing (sklearn observed MedInc, N_raw=20,640) + delta_N",10000,Tests Pre-I/O vs. Post-I/O micro-effect recovery on identical real observations

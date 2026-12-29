@@ -1,0 +1,6 @@
+Serialization_Pipeline,N_per_Stratum,ProtA_Obs_PoolTie,ProtA_p_Drift_vs_Gold,ProtB_PreIO_Power,ProtB_PostIO_Power
+Gold-17d (AWK/R/Py),5000,0.4989 ± 0.0029,0.0,0.240 ± 0.061,0.240 ± 0.061
+R-cat-7d (Default Pipe),5000,0.4997 ± 0.0026,0.0,0.180 ± 0.055,0.180 ± 0.055
+POSIX-AWK-6d (Default OFMT),5000,0.4987 ± 0.0032,0.0,0.160 ± 0.052,0.160 ± 0.052
+Rounded-3d (Coarse CSV),5000,0.9004 ± 0.0002,0.00032,0.060 ± 0.034,0.080 ± 0.039
+Rounded-2d (Deadband CSV),5000,0.9899 ± 0.0000,0.00335,0.200 ± 0.057,0.500 ± 0.071

@@ -1,0 +1,5 @@
+Sample_Size_N,Theo_v_KS_bits,Fitted_Inflection_v50_bits,Collapse_Acceleration_kappa,Transition_Width_95to5_bits
+500,3.04,4.091,1.23,4.799
+2000,4.04,5.281,2.29,2.575
+10000,5.2,6.55,2.15,2.744
+50000,6.36,7.743,2.83,2.078

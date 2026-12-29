@@ -1,0 +1,26 @@
+\begin{table}[htbp]
+\centering
+\caption{Macroscopic tie-rate scaling with sequential MCSE stopping and memory management (Listing S1).}
+\label{tab:supp_s2b}
+\scriptsize
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrr}
+\toprule
+\textbf{Macro\_N} & \textbf{Pipeline} & \textbf{Stopped\_Trials\_t} & \textbf{Within\_Tie\_Rate} & \textbf{MCSE\_Tie\_Rate} & \textbf{Tie\_Detected\_Pct} \\
+\midrule
+10000 & Gold-52b & 25 & 0.0 & 0.0 & 0.0 \\
+10000 & R-32b-Lattice & 25 & 0.0 & 0.0 & 0.0 \\
+10000 & AWK-6d-SigFig & 25 & 0.004584 & 0.0001426 & 100.0 \\
+100000 & Gold-52b & 25 & 0.0 & 0.0 & 0.0 \\
+100000 & R-32b-Lattice & 25 & 1.6e-05 & 2.4e-06 & 84.0 \\
+100000 & AWK-6d-SigFig & 25 & 0.043975 & 0.0001198 & 100.0 \\
+1000000 & Gold-52b & 10 & 0.0 & 0.0 & 0.0 \\
+1000000 & R-32b-Lattice & 10 & 0.000114 & 2.9e-06 & 100.0 \\
+1000000 & AWK-6d-SigFig & 10 & 0.335496 & 0.000102 & 100.0 \\
+2000000 & Gold-52b & 10 & 0.0 & 0.0 & 0.0 \\
+2000000 & R-32b-Lattice & 10 & 0.000227 & 2.8e-06 & 100.0 \\
+2000000 & AWK-6d-SigFig & 10 & 0.5195 & 7.72e-05 & 100.0 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

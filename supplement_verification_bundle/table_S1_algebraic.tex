@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering
+\caption{Machine-precision algebraic identity and certified shifted-variance checks (Listing S0).}
+\label{tab:supp_s1}
+\scriptsize
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrr}
+\toprule
+\textbf{Check\_ID} & \textbf{Analytical\_Target} & \textbf{Numerical\_Evaluation} & \textbf{Abs\_or\_Rel\_Discrepancy} & \textbf{Status} \\
+\midrule
+S0-1 (Multi-decade Z\_cross, d=6) & 9.0909090909090904e-07 & 9.0909090909090904e-07 & 0.000e+00 & Verified (<1e-15) \\
+S0-1 (Multi-decade Z\_cross, d=7) & 9.0909090909090901e-08 & 9.0909090909090901e-08 & 0.000e+00 & Verified (<1e-15) \\
+S0-2 (Fixed-decimal sum q\^{}3, d=1) & 9.2499999999999995e-03 & 9.2500000000000030e-03 & 3.469e-18 & Verified (<1e-16) \\
+S0-2 (Fixed-decimal sum q\^{}3, d=2) & 9.9250000000000000e-05 & 9.9250000000000014e-05 & 1.355e-20 & Verified (<1e-16) \\
+S0-3 (Dyadic midpoint symmetry E[U*]=0.5) & 5.0000000000000000e-01 & 5.0000000000000000e-01 & 0.000e+00 & Exact (0.0 ULPs) \\
+S0-4a (mawk 1-Pass SD at offset 10\^{}7) & 8.1663269772135783e-02 & 1.8187273727578870e+00 & LRE = 0.00 d & Cancellation Collapse \\
+S0-4b (R \& mawk Welford S4 at 10\^{}7) & 8.1663269772135783e-02 & 8.1663270235463270e-02 & |R-AWK|=0.0e+00 (LRE=8.25d) & Verified Consensus \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
