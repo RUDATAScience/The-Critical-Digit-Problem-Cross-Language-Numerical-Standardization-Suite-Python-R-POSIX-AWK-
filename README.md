@@ -33,11 +33,11 @@ This package empirically audits how these architectural asymmetries distort Kolm
 ├── README.md                                     # Bilingual documentation (EN / JA)
 ├── CITATION.cff                                  # Citation metadata for GitHub & Zenodo
 ├── LICENSE                                       # MIT License (code) / CC-BY 4.0 (docs & tables)
-├── notebooks/
-│   ├── 01_trackA_boilerplate_ks_wilcox_audit.ipynb   # Exp-I (Track A): 6-arm boilerplate & SVR audit
-│   ├── 02_trackB_gold_lre_and_lattice_sweep.ipynb    # Exp-I (Track B): 624-state sync, Twin-Oracle LRE & Q_v sweep
-│   ├── 03_expII_to_IV_unified_verification.ipynb     # Canonical 5-point vectors + Exp-II, Exp-III & Exp-IV
-│   └── 04_expV_cross_generator_portability.ipynb     # Exp-V (Appendix): 16 native PRNGs & 2D collision audit
+├── _audit.ipynb
+│   
+│  
+│   
+│   
 ├── manuscript/
 │   ├── main_en.tex                               # English journal manuscript (pdfLaTeX / LuaLaTeX)
 │   ├── main_ja.tex                               # Japanese preprint/journal manuscript (LuaLaTeX)
